@@ -8,7 +8,7 @@ JanVoice is an AI-powered voice monitoring and grievance redressal web applicati
 
 ## 🚀 Quick Start (One Command Starts Everything)
 
-### 1. Install & Run
+### 1. Install & Run (Local Node.js)
 Run the single command from the project root:
 
 ```bash
@@ -21,6 +21,22 @@ This starts both:
 - **React Frontend**: `http://localhost:5173`
 
 Open [http://localhost:5173](http://localhost:5173) in any browser (Chrome, Edge, Firefox, or Safari).
+
+### 2. Run with Docker (Single Command)
+Build and run the entire full-stack app (React + Express + SQLite) in an isolated container:
+
+```bash
+docker compose up --build
+```
+
+*(or using standard Docker CLI:)*
+```bash
+docker build -t janvoice .
+docker run -p 5000:5000 janvoice
+```
+
+Open [http://localhost:5000](http://localhost:5000) to view the complete running application.
+Database files are automatically persisted using the `janvoice-db-data` volume.
 
 ---
 

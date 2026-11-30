@@ -5,6 +5,9 @@ node_modules/
 # Production build
 client/dist/
 
+# Temporary audio files
+temp_vo/
+
 # Environment and sensitive keys
 .env
 .env.local

@@ -1,0 +1,21 @@
+# Ignore dependencies
+node_modules
+*/node_modules
+
+# Ignore local builds
+client/dist
+
+# Ignore local SQLite db and temp logs
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+
+# Ignore video assets and large media
+*.mp4
+temp_vo/
+*.pdf
+
+# Ignore git
+.git
+.gitignore
