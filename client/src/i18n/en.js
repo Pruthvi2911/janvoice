@@ -1,0 +1,103 @@
+export default {
+  appName: 'JanVoice',
+  tagline: 'Citizen Voice Feedback for Public Infrastructure Projects',
+  govIndia: 'Government of India | Public Works & Citizen Monitoring',
+  nav: {
+    dashboard: 'Dashboard',
+    projects: 'Projects',
+    survey: 'Call Simulator',
+    feedback: 'Citizen Feedback',
+    impact: 'Impact & Analytics',
+    resetDemo: 'Reset Demo Data',
+    resetting: 'Resetting...'
+  },
+  callScreen: {
+    incomingCall: 'Incoming Automated Call',
+    verifiedDept: 'Verified Government Department',
+    aiNotice: 'Automated AI Voice Survey System',
+    securityWarning: 'Important: Government never asks for OTP, PIN, Bank details or Money.',
+    acceptCall: 'Accept Call',
+    optOut: 'Opt Out',
+    callEnded: 'Call Ended',
+    callOptedOut: 'Resident Opted Out of Feedback',
+    callConnected: 'Connected with Resident',
+    listening: 'Listening to your voice...',
+    speaking: 'AI Officer is speaking...',
+    speakNow: 'Speak now into microphone',
+    speechUnsupported: 'Voice input not supported in this browser. Please type or use quick options.',
+    callSummary: 'Feedback Summary Understood by AI'
+  },
+  dialogue: {
+    intro: 'Namaste! This is an automated voice feedback call from {department} regarding the project "{projectName}". Do you have 2 minutes to share your honest feedback? Say "Yes" to continue or "Stop" to opt out.',
+    q1: 'Is the {categoryLabel} near you working properly now?',
+    q2: 'Do you feel the work was completed properly?',
+    q3: 'How satisfied are you with the quality, on a scale of 1 to 5?',
+    q4: 'Did the construction work cause you any trouble during or after?',
+    q5: 'Do you have any specific complaint or anything you would like to tell the officials?',
+    followup: 'Can you tell me what exactly the problem is?',
+    unclearRepeat: 'Sorry, I could not hear or understand your response clearly. Could you please say that again?',
+    thankYou: 'Thank you for sharing your valuable feedback! Your answers have been recorded and forwarded directly to the project monitoring officers.',
+    optOutAcknowledgement: 'We understand. Thank you. The call has ended and no further calls will be made.'
+  },
+  quickReplies: {
+    yes: 'Yes, working well',
+    somewhat: 'Somewhat / Average',
+    no: 'No, not working',
+    completedWell: 'Completed properly',
+    poorlyDone: 'Poorly done',
+    noTrouble: 'No trouble at all',
+    hadTrouble: 'Yes, caused trouble',
+    noComplaint: 'No complaint, all good',
+    rating1: '1 - Very Poor',
+    rating2: '2 - Poor',
+    rating3: '3 - Average',
+    rating4: '4 - Good',
+    rating5: '5 - Excellent'
+  },
+  categories: {
+    roads: 'road work',
+    water: 'water supply pipeline',
+    drainage: 'drainage & sewer system',
+    sanitation: 'sanitation facility'
+  },
+  dashboard: {
+    title: 'Public Infrastructure Citizen Feedback Dashboard',
+    subtitle: 'Real-time monitoring of citizen sentiment, completion rates, and grievance resolution.',
+    contacted: 'Citizens Contacted',
+    completionRate: 'Survey Completion Rate',
+    satisfaction: 'Overall Citizen Satisfaction',
+    openComplaints: 'Active Complaints',
+    needsAttention: 'Needs Immediate Attention (< 3.0)',
+    projectComparison: 'Project Satisfaction Score Comparison',
+    viewAllProjects: 'View All Projects',
+    benchmarkNotice: 'Projects scoring below 3.0 out of 5 require field audit.'
+  },
+  feedback: {
+    title: 'Citizen Voice Transcripts & Complaints',
+    subtitle: 'All recorded citizen answers with AI sentiment classification and complaint resolution status.',
+    searchPlaceholder: 'Search resident ID, answer text, or project...',
+    allProjects: 'All Projects',
+    allStatuses: 'All Statuses',
+    openOnly: 'Open Complaints Only',
+    resolvedOnly: 'Resolved Only',
+    markResolved: 'Mark Resolved',
+    markOpen: 'Reopen',
+    noFeedbackFound: 'No feedback entries found matching your filter.'
+  },
+  impact: {
+    title: 'Impact & Data Science Analytics',
+    subtitle: 'Evidence-based infrastructure performance, funnel drop-offs, and service equity across languages.',
+    answerRate: 'Call Answer Rate',
+    completionRate: 'Completion Rate',
+    avgResolutionTime: 'Avg Complaint Resolution Time',
+    funnelTitle: 'Citizen Call Funnel & Drop-off by Question',
+    satisfactionPerProject: 'Satisfaction Score by Infrastructure Project',
+    satisfactionOverTime: 'Monthly Satisfaction Score Trend',
+    sentimentSplit: 'Overall Citizen Sentiment Breakdown',
+    topComplaints: 'Top Grievance Categories Reported by Residents',
+    languageEquity: 'Satisfaction Equity Across Languages (Fairness Check)',
+    beforeAfterTitle: 'Before vs After Satisfaction on Fixed Projects',
+    beforeScore: 'Before Resolution',
+    afterScore: 'After Resolution'
+  }
+};

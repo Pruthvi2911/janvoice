@@ -1,0 +1,19 @@
+{
+  "name": "janvoice",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "concurrently -k -p \"[{name}]\" -n \"SERVER,CLIENT\" -c \"blue,green\" \"npm run server\" \"npm run client\"",
+    "dev": "concurrently -k -p \"[{name}]\" -n \"SERVER,CLIENT\" -c \"blue,green\" \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "test": "node -e \"import('./server/db/index.js').then(m => { m.initializeDatabase(); console.log('Database initialized successfully!'); import('./server/analytics/index.js').then(a => { const d = a.getDashboardStats(); console.log('JanVoice Verification Passed: ' + d.headline.citizensContacted + ' citizens contacted, ' + d.headline.openComplaints + ' complaints.'); }); });\"",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "puppeteer": "^25.19.0"
+  }
+}
